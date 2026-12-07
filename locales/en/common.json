@@ -1,1 +1,185 @@
-{"actions":{"approve":"Approve","back":"Back to queue","reject":"Reject","reset":"Reset demo data","view":"View details"},"app":{"demoBadge":"Demo data","name":"Veyla","tagline":"Trust & Safety"},"decisions":{"approved":"Approved","empty":"No decisions yet this session. Approve or reject an item to see it here.","rejected":"Rejected","title":"Recent decisions"},"detail":{"applicant":"Applicant","dob":"Date of birth","dobYearOnly":"year only, demo","docNumber":"Document number","docPreview":"Document preview","previewHint":"Placeholder preview — no real document image is shown in this demo.","riskFlags":"Risk flags","submittedAt":"Submitted","title":"Verification details"},"doc":{"driversLicense":"Driver's license","nationalId":"National ID","passport":"Passport"},"flags":{"blurry":"Blurry photo","expired":"Expired document","mismatch":"Name mismatch","none":"No flags"},"header":{"greeting":"Good morning, Ines","langToggle":"العربية","subtitle":"Here is what needs your review today."},"misc":{"allCaughtUp":"All caught up — the queue is empty.","items":"items","sec":"s"},"nav":{"checks":"Checks","overview":"Overview","queue":"Review queue","rules":"Rules","settings":"Settings","team":"Team"},"queue":{"clear":"Clear","country":"Country","docType":"Document","empty":"No items match this view","emptyHint":"Try a different filter or search term.","filterAll":"All","filterClear":"Clear","filterFlagged":"Flagged","filterPending":"Pending","flagged":"Flagged","searchPlaceholder":"Search by name…","submitted":"Submitted","title":"Review queue"},"stats":{"avgTime":"Average verification time","checksHint":"approved + rejected today","checksToday":"Checks today","queue":"Review queue","queueHint":"items waiting for review","successRate":"Success rate today","timeHint":"median across completed checks","trendDown":"down vs yesterday","trendFlat":"same as yesterday","trendUp":"up vs yesterday"},"toast":{"approved":"Approved","rejected":"Rejected","reset":"Demo data has been reset."}}
+{
+  "nav": {
+    "links": [
+      "Checks",
+      "Compliance",
+      "Pricing"
+    ],
+    "cta": "Get sandbox keys",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "Identity verification · API first",
+    "title": "Know who you are onboarding in eleven seconds.",
+    "line": "Veyla verifies identity documents, selfies and address for fintechs and marketplaces in MENA: Arabic and Latin documents, sanctions and PEP screening, and an audit trail your regulator will accept.",
+    "cta": "Read the docs",
+    "secondary": "Try the sandbox",
+    "scroll": "How it works",
+    "photoAlt": "A phone screen scanning an identity document"
+  },
+  "lede": {
+    "title": "Built for Arabic documents, not retrofitted for them.",
+    "body": "Most verification vendors handle Latin script and treat Arabic as an edge case. Veyla was built against Egyptian, Saudi and Emirati documents first: the national ID, the resident permit, the Arabic-name transliteration problem, and the fact that a name on a document and a name on a bank account rarely match exactly.",
+    "meta": [
+      {
+        "label": "Median decision",
+        "value": "11 s"
+      },
+      {
+        "label": "Document types",
+        "value": "240"
+      },
+      {
+        "label": "Countries",
+        "value": "14"
+      },
+      {
+        "label": "Uptime",
+        "value": "99.98%"
+      }
+    ]
+  },
+  "rows": {
+    "eyebrow": "The checks",
+    "title": "What runs on every submission",
+    "items": [
+      {
+        "n": "01",
+        "title": "Document authenticity",
+        "body": "Hologram, font, MRZ and chip checks against the issuing country's reference set, with a liveness test that catches a photo of a photo.",
+        "photoAlt": "Close-up of an identity document under light"
+      },
+      {
+        "n": "02",
+        "title": "Face match and liveness",
+        "body": "A selfie is compared with the document portrait, and the capture is checked for screens, masks and deepfakes before the match is scored.",
+        "photoAlt": "A person taking a selfie for verification"
+      },
+      {
+        "n": "03",
+        "title": "Arabic name matching",
+        "body": "محمد and Mohamed and Mohammed are the same person. Veyla normalises transliteration and returns a match score with the reasoning attached.",
+        "photoAlt": "Arabic text on a screen"
+      },
+      {
+        "n": "04",
+        "title": "Screening and audit",
+        "body": "Sanctions, PEP and adverse media lists, run per jurisdiction, with every decision written to an append-only log you can export for an audit.",
+        "photoAlt": "A compliance dashboard on a monitor"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "11 s",
+        "label": "Median decision"
+      },
+      {
+        "value": "240",
+        "label": "Document types"
+      },
+      {
+        "value": "14",
+        "label": "Countries"
+      },
+      {
+        "value": "99.98%",
+        "label": "Uptime, 12 months"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Inside",
+    "title": "The flow, from capture to decision",
+    "items": [
+      {
+        "caption": "Capture SDK"
+      },
+      {
+        "caption": "Document checks"
+      },
+      {
+        "caption": "Match score"
+      },
+      {
+        "caption": "Audit log"
+      }
+    ]
+  },
+  "quote": {
+    "text": "The Arabic name matching is the reason we switched. We were rejecting 8% of good customers on name mismatches and had no way to explain it.",
+    "attribution": "Hala Mostafa",
+    "role": "Head of compliance, payments provider"
+  },
+  "cta": {
+    "eyebrow": "Start",
+    "title": "Sandbox keys in a day",
+    "body": "Tell us what you onboard and which countries you operate in. We send sandbox keys, sample documents and the integration guide.",
+    "bullets": [
+      "Sandbox in one day",
+      "Pricing per verification",
+      "Data residency in the EU or UAE"
+    ],
+    "note": "No minimum volume for the first three months."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Work email",
+    "message": "What you onboard, and where",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@company.com",
+    "messagePlaceholder": "Retail customers, Egypt and UAE",
+    "submit": "Get sandbox keys",
+    "success": "Sent. Sandbox keys and the integration guide arrive within a day.",
+    "error": "Check the name and work email, then send again."
+  },
+  "footer": {
+    "blurb": "Veyla verifies identity documents, selfies and address for fintechs and marketplaces in MENA, with Arabic-first name matching and an exportable audit trail.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "Document checks",
+          "Face match",
+          "Screening",
+          "Audit log"
+        ]
+      },
+      {
+        "title": "Developers",
+        "links": [
+          "Docs",
+          "Sandbox",
+          "SDKs",
+          "Status"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "Security",
+          "Compliance",
+          "Contact",
+          "Careers"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Veyla, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "VEYLA — Know who you are onboarding in eleven seconds.",
+    "description": ""
+  }
+}
